@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAPSULE | Street-Style Fashion &amp; Footwear</title>
+  <!-- Google Fonts: Oswald for bold editorial street headings + Inter for crisp UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span>CAPSULE Archive Drop &bull; Complimentary Express Delivery on Orders Above ₹4,995</span>
+      <ul class="utility-links">
+        <li><a href="#featured-drop">Flagship Stores</a></li>
+        <li><a href="#footer-help">Help</a></li>
+        <li><a href="#capsule-club">Join Club</a></li>
+        <li><a href="#capsule-club">Sign In</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Main Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="capsule-brand" aria-label="CAPSULE Home">
+        <!-- Custom Capsule Emblem SVG -->
+        <svg class="capsule-icon" viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+          <rect x="2" y="2" width="40" height="20" rx="10" />
+          <line x1="22" y1="2" x2="22" y2="22" />
+          <circle cx="13" cy="12" r="2.5" fill="currentColor" stroke="none" />
+        </svg>
+        <span class="brand-wordmark">CAPSULE</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#collections">New Drops</a></li>
+          <li><a href="#catalog">Streetwear</a></li>
+          <li><a href="#catalog">Footwear</a></li>
+          <li><a href="#featured-drop">Archive</a></li>
+          <li><a href="#reviews">Community</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <form class="capsule-search" role="search" action="#catalog">
+          <label for="capsule-search-input" class="sr-only">Search CAPSULE pieces</label>
+          <button type="submit" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+          <input type="search" id="capsule-search-input" name="q" placeholder="Search drops..." />
+        </form>
+
+        <a href="#featured-drop" class="tool-icon" aria-label="Saved Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+        </a>
+
+        <a href="#featured-drop" class="tool-icon bag-icon" aria-label="Shopping Bag with 2 items">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="bag-count">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Full-Bleed Street Editorial Hero Banner -->
+    <section class="capsule-hero" aria-labelledby="hero-title">
+      <div class="hero-backdrop"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="hero-kicker">CAPSULE 004 &bull; URBAN UTILITY</span>
+          <h1 id="hero-title">BUILT FOR CONCRETE.<br />WORN WITHOUT LIMITS.</h1>
+          <p>
+            Heavyweight 480GSM French terry hoodies, relaxed utility cargos, and sculptural street footwear crafted for modern city rotation.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#catalog" class="btn-capsule-light">Shop Drop 004</a>
+            <a href="#featured-drop" class="btn-capsule-outline">Explore High-Tops</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Limited Capsule Drop Ticker -->
+    <div class="drop-ticker" role="region" aria-label="Capsule Drop Alert">
+      <div class="container ticker-inner">
+        <span class="volt-tag">ARCHIVE ACCESS</span>
+        <p>Extra 20% Off Oversized Outerwear &amp; Chunky Sneakers with Code <strong>CAPSULE20</strong></p>
+      </div>
+    </div>
+
+    <!-- Shop by Curated Edit Cards -->
+    <section class="collections-section container" id="collections" aria-labelledby="collections-heading">
+      <div class="section-header-row">
+        <h2 id="collections-heading" class="display-heading">CURATED EDITS</h2>
+        <a href="#catalog" class="link-underline">View Full Lookbook &rarr;</a>
+      </div>
+
+      <div class="icon-cards-grid">
+        <article class="icon-card">
+          <img
+            src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=700&q=80"
+            alt="Oversized streetwear hoodies and varsity jackets"
+          />
+          <div class="icon-card-overlay">
+            <span>HEAVYWEIGHT LAYERS</span>
+            <h3>OUTERWEAR &amp; HOODIES</h3>
+          </div>
+        </article>
+
+        <article class="icon-card">
+          <img
+            src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=80"
+            alt="High-top and chunky street sneakers"
+          />
+          <div class="icon-card-overlay">
+            <span>SCULPTED SOLES</span>
+            <h3>STREET FOOTWEAR</h3>
+          </div>
+        </article>
+
+        <article class="icon-card">
+          <img
+            src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=80"
+            alt="Baggy denim and tactical cargo trousers"
+          />
+          <div class="icon-card-overlay">
+            <span>RELAXED SILHOUETTES</span>
+            <h3>CARGOS &amp; DENIM</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Main Streetwear & Footwear Catalog with Filter Sidebar -->
+    <section class="catalog-layout container" id="catalog" aria-labelledby="catalog-heading">
+      <!-- Left Filter Sidebar -->
+      <aside class="capsule-sidebar" aria-label="Product Filters">
+        <div class="sidebar-top">
+          <h2>Filters (4)</h2>
+          <span class="filter-pill">Ready to Ship</span>
+        </div>
+
+        <form class="capsule-filter-form">
+          <fieldset class="filter-block">
+            <legend>Category</legend>
+            <label class="capsule-check">
+              <input type="checkbox" name="cat" value="hoodies" checked /> Heavyweight Hoodies
+            </label>
+            <label class="capsule-check">
+              <input type="checkbox" name="cat" value="sneakers" checked /> Street Sneakers
+            </label>
+            <label class="capsule-check">
+              <input type="checkbox" name="cat" value="bottoms" /> Cargo &amp; Baggy Denim
+            </label>
+            <label class="capsule-check">
+              <input type="checkbox" name="cat" value="jackets" /> Bomber &amp; Varsity Jackets
+            </label>
+          </fieldset>
+
+          <fieldset class="filter-block">
+            <legend>Fit Profile</legend>
+            <label class="capsule-check">
+              <input type="checkbox" name="fit" value="oversized" checked /> Boxy / Oversized
+            </label>
+            <label class="capsule-check">
+              <input type="checkbox" name="fit" value="relaxed" /> Relaxed Wide-Leg
+            </label>
+            <label class="capsule-check">
+              <input type="checkbox" name="fit" value="true" /> True to Size
+            </label>
+          </fieldset>
+
+          <fieldset class="filter-block">
+            <legend>Shop By Price</legend>
+            <label class="capsule-check">
+              <input type="checkbox" name="price" value="under-4500" /> Under ₹4,495
+            </label>
+            <label class="capsule-check">
+              <input type="checkbox" name="price" value="4500-8500" /> ₹4,500 - ₹8,495
+            </label>
+            <label class="capsule-check">
+              <input type="checkbox" name="price" value="over-8500" /> Over ₹8,500
+            </label>
+          </fieldset>
+
+          <fieldset class="filter-block no-border">
+            <legend>Palette</legend>
+            <div class="swatch-row">
+              <label class="swatch-item" title="Washed Onyx">
+                <input type="checkbox" name="color" value="onyx" checked />
+                <span class="swatch-dot" style="background:#141414;"></span>
+                <span>Washed Onyx</span>
+              </label>
+              <label class="swatch-item" title="Raw Stone">
+                <input type="checkbox" name="color" value="stone" />
+                <span class="swatch-dot" style="background:#d6d3cd;"></span>
+                <span>Raw Stone</span>
+              </label>
+              <label class="swatch-item" title="Acid Volt">
+                <input type="checkbox" name="color" value="volt" />
+                <span class="swatch-dot" style="background:#ceff00; border:1px solid #bbb;"></span>
+                <span>Acid Volt</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <button type="reset" class="btn-clear-filters">Reset All Filters</button>
+        </form>
+      </aside>
+
+      <!-- Product Grid -->
+      <div class="catalog-products-area">
+        <div class="catalog-topbar">
+          <h2 id="catalog-heading" class="display-heading">DROP 004 PIECES &amp; FOOTWEAR (6)</h2>
+          <span class="sort-indicator">Sort By: Newest Release</span>
+        </div>
+
+        <div class="capsule-product-grid">
+          <!-- Product 1 -->
+          <article class="capsule-card">
+            <div class="capsule-card-media">
+              <span class="capsule-tag">480GSM Heavyweight</span>
+              <img
+                src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80"
+                alt="CAPSULE Boxy Acid-Wash Hoodie in Charcoal"
+              />
+            </div>
+            <div class="capsule-card-body">
+              <span class="status-label">Limited Batch</span>
+              <h3>Boxy Acid-Wash Terry Hoodie</h3>
+              <p class="subtitle">Unisex Streetwear &bull; Washed Onyx</p>
+              <div class="card-footer-row">
+                <p class="capsule-price">₹4,895</p>
+                <a href="#featured-drop" class="btn-quick-bag">Select Size</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="capsule-card">
+            <div class="capsule-card-media">
+              <span class="capsule-tag tag-promo">20% Off</span>
+              <img
+                src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=600&q=80"
+                alt="CAPSULE Aero-Court Low Leather Sneakers"
+              />
+            </div>
+            <div class="capsule-card-body">
+              <span class="status-label">Core Footwear</span>
+              <h3>Aero-Court Low Leather Sneakers</h3>
+              <p class="subtitle">Chunky Cup-Sole &bull; Chalk / Gum</p>
+              <div class="card-footer-row">
+                <p class="capsule-price">₹7,995 <span class="strike-price">₹9,995</span></p>
+                <a href="#featured-drop" class="btn-quick-bag">Select Size</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="capsule-card">
+            <div class="capsule-card-media">
+              <span class="capsule-tag">Best Seller</span>
+              <img
+                src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80"
+                alt="CAPSULE Moto-Patch Oversized Bomber Jacket"
+              />
+            </div>
+            <div class="capsule-card-body">
+              <span class="status-label">Archive Outerwear</span>
+              <h3>Tech-Nylon Utility Bomber</h3>
+              <p class="subtitle">Cropped Boxy Fit &bull; Olive / Black</p>
+              <div class="card-footer-row">
+                <p class="capsule-price">₹8,495</p>
+                <a href="#featured-drop" class="btn-quick-bag">Select Size</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="capsule-card">
+            <div class="capsule-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=600&q=80"
+                alt="CAPSULE 8-Pocket Parachute Cargo Pants"
+              />
+            </div>
+            <div class="capsule-card-body">
+              <span class="status-label">Relaxed Fit</span>
+              <h3>8-Pocket Parachute Cargo Pants</h3>
+              <p class="subtitle">Ripstop Cotton &bull; Graphite</p>
+              <div class="card-footer-row">
+                <p class="capsule-price">₹5,295</p>
+                <a href="#featured-drop" class="btn-quick-bag">Select Size</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="capsule-card">
+            <div class="capsule-card-media">
+              <span class="capsule-tag tag-promo">15% Off</span>
+              <img
+                src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=600&q=80"
+                alt="CAPSULE Concrete Runner V2 Suede Sneakers"
+              />
+            </div>
+            <div class="capsule-card-body">
+              <span class="status-label">Street Runner</span>
+              <h3>Concrete Runner V2 Suede</h3>
+              <p class="subtitle">Vibram Grip Sole &bull; Off-White</p>
+              <div class="card-footer-row">
+                <p class="capsule-price">₹8,995 <span class="strike-price">₹10,595</span></p>
+                <a href="#featured-drop" class="btn-quick-bag">Select Size</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="capsule-card">
+            <div class="capsule-card-media">
+              <span class="capsule-tag">Heavy Denim</span>
+              <img
+                src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80"
+                alt="CAPSULE Distressed Wide-Leg Carpenter Denim"
+              />
+            </div>
+            <div class="capsule-card-body">
+              <span class="status-label">14oz Raw Selvedge</span>
+              <h3>Wide-Leg Carpenter Street Denim</h3>
+              <p class="subtitle">Vintage Indigo Wash &bull; Unisex</p>
+              <div class="card-footer-row">
+                <p class="capsule-price">₹5,795</p>
+                <a href="#featured-drop" class="btn-quick-bag">Select Size</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Drop Detail Spotlight with Size Grid & Add-to-Bag UI -->
+    <section class="pdp-spotlight container" id="featured-drop" aria-labelledby="pdp-title">
+      <div class="pdp-wrapper">
+        <div class="pdp-visual">
+          <span class="pdp-badge">&#9733; Top Rated Drop &bull; 4.9 (340 Reviews)</span>
+          <img
+            src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80"
+            alt="CAPSULE Apex-01 High-Top Leather Street Sneakers"
+          />
+        </div>
+
+        <div class="pdp-details">
+          <span class="pdp-kicker">CAPSULE ARCHIVE FOOTWEAR</span>
+          <h2 id="pdp-title">Apex-01 High-Top Street Sneaker</h2>
+          <p class="pdp-sub">Full-Grain Tumbled Leather &bull; SKU: CAP-004-HI</p>
+          <p class="pdp-price">₹11,495 <span class="tax-note">incl. of all taxes &amp; free express shipping</span></p>
+
+          <p class="pdp-description">
+            Built with hand-burnished full-grain leather panels, a padded ankle collar, dual-density foam midsole, and high-abrasion street tread for effortless day-to-night styling.
+          </p>
+
+          <form class="capsule-bag-form" action="#bag-updated">
+            <div class="size-header">
+              <label for="uk-size">Select UK Size</label>
+              <span>True to Street Fit</span>
+            </div>
+
+            <div class="size-selector-grid">
+              <label class="size-tile">
+                <input type="radio" name="shoe_size" value="UK 7" />
+                <span>UK 7</span>
+              </label>
+              <label class="size-tile">
+                <input type="radio" name="shoe_size" value="UK 8" />
+                <span>UK 8</span>
+              </label>
+              <label class="size-tile">
+                <input type="radio" name="shoe_size" value="UK 9" checked />
+                <span>UK 9</span>
+              </label>
+              <label class="size-tile">
+                <input type="radio" name="shoe_size" value="UK 10" />
+                <span>UK 10</span>
+              </label>
+              <label class="size-tile">
+                <input type="radio" name="shoe_size" value="UK 11" />
+                <span>UK 11</span>
+              </label>
+              <label class="size-tile">
+                <input type="radio" name="shoe_size" value="UK 12" />
+                <span>UK 12</span>
+              </label>
+            </div>
+
+            <div class="qty-row">
+              <label for="uk-size">Quantity</label>
+              <select id="uk-size" name="quantity" required>
+                <option value="1" selected>1 Pair</option>
+                <option value="2">2 Pairs</option>
+                <option value="3">3 Pairs</option>
+              </select>
+            </div>
+
+            <div class="pdp-actions">
+              <button type="submit" class="btn-add-bag">Add to Bag &mdash; ₹11,495</button>
+              <a href="#capsule-club" class="btn-fav-outline">Save &#9825;</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Reviews -->
+    <section class="reviews-section container" id="reviews" aria-labelledby="reviews-heading">
+      <h2 id="reviews-heading" class="display-heading center-heading">WORN BY THE CAPSULE COMMUNITY</h2>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <h3>"The 480GSM hoodie drape is unreal"</h3>
+          <p>
+            "Zero shrinkage after wash and the cropped boxy cut sits cleanly over wide-leg cargos. Easily my most worn piece this season."
+          </p>
+          <span class="reviewer-meta">Rohan K. &bull; Verified Buyer (New Delhi)</span>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <h3>"Apex-01 leather feels luxury-grade"</h3>
+          <p>
+            "Ordered UK 9 and the cushioning is super comfortable for walking all day. The tumbled leather creases cleanly right out of the box."
+          </p>
+          <span class="reviewer-meta">Ananya T. &bull; Verified Buyer (Mumbai)</span>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <h3>"Best parachute cargos in my rotation"</h3>
+          <p>
+            "Adjustable ankle toggles let you switch between stacked over sneakers or cuffed. Fast 48-hour delivery too."
+          </p>
+          <span class="reviewer-meta">Devansh M. &bull; Verified Buyer (Bengaluru)</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- CAPSULE CLUB Sign-Up Banner -->
+    <section class="membership-section container" id="capsule-club" aria-labelledby="member-heading">
+      <div class="member-banner">
+        <span class="volt-tag">CAPSULE CLUB</span>
+        <h2 id="member-heading">EARLY ACCESS TO LIMITED CAPSULE DROPS</h2>
+        <p>
+          Join the list for 24-hour early access to numbered streetwear releases, private archive sales, and ₹1,000 off your first order.
+        </p>
+        <form class="member-form" action="#joined">
+          <label for="member-email" class="sr-only">Enter your email to join CAPSULE Club</label>
+          <input
+            type="email"
+            id="member-email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+          />
+          <button type="submit" class="btn-capsule-light">Unlock Access</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Editorial Footer -->
+  <footer class="capsule-footer" id="footer-help">
+    <div class="container footer-top-grid">
+      <div class="footer-col">
+        <h3>SHOP</h3>
+        <ul>
+          <li><a href="#collections">New Arrivals</a></li>
+          <li><a href="#catalog">Heavyweight Hoodies</a></li>
+          <li><a href="#catalog">Street Sneakers</a></li>
+          <li><a href="#catalog">Cargos &amp; Denim</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>CLIENT SERVICE</h3>
+        <ul>
+          <li><a href="#footer-help">Track Order</a></li>
+          <li><a href="#catalog">Shipping &amp; Delivery</a></li>
+          <li><a href="#catalog">14-Day Easy Exchanges</a></li>
+          <li><a href="#featured-drop">Size &amp; Fit Guide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>BRAND</h3>
+        <ul>
+          <li><a href="#collections">About CAPSULE</a></li>
+          <li><a href="#collections">Lookbook 2026</a></li>
+          <li><a href="#featured-drop">Flagship Studios</a></li>
+          <li><a href="#capsule-club">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col social-col">
+        <h3>CONNECT</h3>
+        <div class="capsule-socials">
+          <a href="#" aria-label="CAPSULE on X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="CAPSULE on Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" aria-label="CAPSULE on YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom-bar">
+      <span>&#128205; New Delhi &bull; Mumbai &bull; Bengaluru</span>
+      <p>&copy; 2026 CAPSULE Streetwear Studio. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
